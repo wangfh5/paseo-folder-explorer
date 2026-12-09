@@ -1,19 +1,25 @@
-文件夹浏览器在 workspace 的 Explorer 中加入一个 **Folders** 标签页，与 Files、Changes 并列。它可以浏览主机上的任意文件夹，包括当前 workspace 之外的文件夹；界面与内置的 Files 标签页一致：相同的文件图标、行距、缩进参考线、排序控件、搜索框和右键菜单。无需切换 workspace，就能查看数据集、共享盘、相邻仓库或参考资料。
+文件夹浏览器在 workspace 的 Explorer 中加入一个 **Folders** 标签页，与 Files、Changes 并列。它可以打开主机上的任意文件夹，包括当前 workspace 之外的文件夹，让你无需离开当前 workspace，就能查看数据集、共享盘、相邻仓库或参考资料。
 
-## 使用方法
+## 原生 UI
 
-- 在命令中心选择 **Open Folders tab** 打开标签页，或在输入框中运行 `/folder <路径>` 打开指定文件夹。路径可以以 `~` 开头。
-- 搜索框上方的面包屑显示当前文件夹。点击某一段跳到该层级，右键可使用文件夹操作。
-- 点击文件夹展开，点击文件在 Paseo 的文件查看器中打开。**Name** 在名称、修改时间和大小之间切换排序，文件夹始终在前。
-- 搜索框查找当前文件夹下的文件和文件夹。要浏览其他文件夹，输入以 `/` 或 `~` 开头的路径并按回车。
-- 工具栏可以前往上一级、workspace 文件夹或最近打开的文件夹，用编辑器打开当前文件夹，显示隐藏文件，以及刷新。在手机和窄窗口中，前四项收在 **…** 按钮里。
-- 右键单击某一行（触屏设备上长按）可使用 **Collapse folder**、**Open in** 编辑器、**Set as root**、**Open to the side**、**Copy path**、**Copy relative path** 和 **Reveal in Finder**。
+标签页的界面与内置 Files 标签页一致：相同的文件图标、行高、缩进参考线、悬停和选中颜色、排序控件、搜索框和右键菜单，浅色深色主题都一样。点击文件夹展开，点击文件在 Paseo 的文件查看器中打开。**Name** 在名称、修改时间和大小之间切换排序，文件夹始终在前。该标签页只读，不会新建、重命名、移动或删除文件。
 
-该标签页只读，不会新建、重命名、移动或删除文件。
+## 随处 Open in IDE
 
-## 用编辑器打开文件夹
+每个文件夹的右键菜单、每段面包屑的右键菜单以及工具栏上都有 **Open in**，工具栏上的按钮打开当前文件夹。它使用 workspace 顶栏 Open in 菜单中选定的编辑器。daemon 与 App 在同一台电脑上时，插件在这台电脑上启动该编辑器；App 通过 SSH 连接 daemon 时，插件像 Paseo 对 SSH 主机的处理一样，通过编辑器的 Remote-SSH 链接打开文件夹。支持 VS Code、VS Code Insiders、VSCodium、Cursor、Antigravity 和 Zed。本机主机还可以 **Reveal in Finder**（或系统文件管理器）。其他连接方式以及移动端 App 中，菜单只提供复制操作。
 
-**Open in** 使用 workspace 顶栏 Open in 菜单中选定的编辑器。daemon 与 App 在同一台电脑上时，插件在这台电脑上启动该编辑器，或 Finder、系统文件管理器。App 通过 SSH 连接 daemon 时，插件像 Paseo 对 SSH 主机的处理一样，通过编辑器的 Remote-SSH 链接打开文件夹。支持 VS Code、VS Code Insiders、VSCodium、Cursor、Antigravity 和 Zed。其他连接方式以及移动端 App 中，菜单只提供复制操作。
+## 面包屑导航
+
+搜索框上方的面包屑显示当前文件夹。点击某一段跳到该层级，右键可使用文件夹操作。路径较长时可以滚动，并始终显示当前文件夹。
+
+## 打开任意文件夹
+
+- 在搜索框中输入以 `/` 或 `~` 开头的路径并按回车，或在输入框中运行 `/folder <路径>`。
+- 在命令中心选择 **Open Folders tab** 打开标签页。
+- 用工具栏前往上一级、workspace 文件夹或最近打开的文件夹。在手机和窄窗口中，这些按钮收在 **…** 按钮里。
+- 右键文件夹，选择 **Set as root**。
+
+搜索框还可以按名称查找当前文件夹下的文件和文件夹。每一行都提供 **Copy path** 和 **Copy relative path**。
 
 ## 要求与限制
 

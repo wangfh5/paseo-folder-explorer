@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Paseo plugin that browses any folder on the host in an Explorer tab that looks and works like the built-in Files tab",
+  "description": "Paseo plugin: an Explorer tab for any folder on the host that looks exactly like the built-in Files tab, with breadcrumbs and Open in your IDE everywhere",
   "license": "MIT",
   "author": "Fohong Wang (https://github.com/wangfh5)",
   "repository": {

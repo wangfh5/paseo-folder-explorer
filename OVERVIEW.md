@@ -1,19 +1,25 @@
-Folder explorer adds a **Folders** tab to the workspace Explorer, next to Files and Changes. It browses any folder on the host, including folders outside the current workspace, and is drawn like the built-in Files tab: the same file icons, row spacing, indent guides, sort control, search field, and context menu. Use it to look through a dataset, a shared drive, a sibling repository, or reference material while you stay in the workspace you are working in.
+Folder explorer adds a **Folders** tab to the workspace Explorer, next to Files and Changes. It opens any folder on the host, including folders outside the current workspace, so you can look through a dataset, a shared drive, a sibling repository, or reference material without leaving the workspace you are in.
 
-## Using it
+## Native UI
 
-- Open the tab with **Open Folders tab** in the Command Center, or run `/folder <path>` in a composer to show a specific folder. Paths can start with `~`.
-- Breadcrumbs above the search field show the current folder. Click a segment to move up to it, or right-click it for the folder actions.
-- Click a folder to expand it, and a file to open it in Paseo's file viewer. **Name** switches the sort between name, modified time, and size, with folders first.
-- The search field finds files and folders under the current folder. To browse another folder, type a path that starts with `/` or `~` and press Enter.
-- The toolbar goes to the parent folder, the workspace folder, or a recently opened folder, opens the current folder in your editor, shows hidden files, and refreshes. On phones and narrow windows, the first four are under the **…** button.
-- Right-click a row, or long-press on a touch screen, for **Collapse folder**, **Open in** your editor, **Set as root**, **Open to the side**, **Copy path**, **Copy relative path**, and **Reveal in Finder**.
+The tab is drawn like the built-in Files tab: the same file icons, row height, indent guides, hover and selection colors, sort control, search field, and context menu, in light and dark themes. Click a folder to expand it, and a file to open it in Paseo's file viewer. **Name** switches the sort between name, modified time, and size, with folders first. The tab is read-only: it does not create, rename, move, or delete files.
 
-The tab is read-only. It does not create, rename, move, or delete files.
+## Open in your IDE, from anywhere
 
-## Opening folders in an editor
+**Open in** appears on every folder's context menu, every breadcrumb's context menu, and the toolbar, where it opens the current folder. It uses the editor chosen in the workspace header's Open in menu. When the daemon runs on the same computer as the app, the plugin starts that editor on that computer. When the app reaches the daemon over SSH, it opens the folder through the editor's Remote-SSH link, as Paseo does for SSH hosts. VS Code, VS Code Insiders, VSCodium, Cursor, Antigravity, and Zed are supported. **Reveal in Finder** (or the system file manager) is available for local hosts. For other connections and in the mobile apps, the menu offers the copy actions instead.
 
-**Open in** uses the editor chosen in the workspace header's Open in menu. When the daemon runs on the same computer as the app, the plugin starts that editor, or Finder or the system file manager, on that computer. When the app reaches the daemon over SSH, it opens the folder through the editor's Remote-SSH link, as Paseo does for SSH hosts. VS Code, VS Code Insiders, VSCodium, Cursor, Antigravity, and Zed are supported. For other connections and in the mobile apps, the menu offers the copy actions instead.
+## Breadcrumb navigation
+
+Breadcrumbs above the search field show the current folder. Click a segment to move up to it, or right-click it for the folder actions. Long paths scroll, keeping the current folder in view.
+
+## Open any folder
+
+- Type a path that starts with `/` or `~` in the search field and press Enter, or run `/folder <path>` in a composer.
+- Open the tab with **Open Folders tab** in the Command Center.
+- Use the toolbar to go to the parent folder, the workspace folder, or a recently opened folder. On phones and narrow windows these are under the **…** button.
+- Right-click a folder and choose **Set as root**.
+
+The search field also finds files and folders under the current folder by name. Every row offers **Copy path** and **Copy relative path**.
 
 ## Requirements and limits
 

@@ -1,18 +1,25 @@
 {
   "id": "folder-explorer",
   "name": "Folder explorer",
-  "description": "Browse any folder on the host from a workspace's Explorer, in a tab that looks and works like the built-in Files tab.",
+  "description": "An Explorer tab for any folder on the host that looks exactly like the built-in Files tab, with breadcrumbs and Open in your IDE everywhere.",
   "translations": {
     "zh-CN": {
       "name": "文件夹浏览器",
-      "description": "在 workspace 的 Explorer 中浏览主机上的任意文件夹，外观和用法与内置的 Files 标签页一致。"
+      "description": "在 Explorer 中打开主机上的任意文件夹，界面与内置 Files 标签页一模一样，并提供面包屑导航和随处可用的 Open in IDE。",
+      "media": [
+        "docs/images/native-ui.zh-CN.webp",
+        "docs/images/open-in-ide.zh-CN.webp",
+        "docs/images/breadcrumbs.zh-CN.webp",
+        "docs/images/any-folder.zh-CN.webp"
+      ]
     }
   },
   "icon": "icon.png",
   "media": [
-    "docs/images/folders-tab.png",
-    "docs/images/context-menu.png",
-    "docs/images/folders-tab-dark.png"
+    "docs/images/native-ui.webp",
+    "docs/images/open-in-ide.webp",
+    "docs/images/breadcrumbs.webp",
+    "docs/images/any-folder.webp"
   ],
   "requirements": {
     "paseo": ">=0.20.2"
