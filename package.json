@@ -1,0 +1,55 @@
+{
+  "name": "paseo-folder-explorer",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Paseo plugin that browses any folder on the host in an Explorer tab that looks and works like the built-in Files tab",
+  "license": "MIT",
+  "author": "Fohong Wang (https://github.com/wangfh5)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wangfh5/paseo-folder-explorer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wangfh5/paseo-folder-explorer/issues"
+  },
+  "homepage": "https://github.com/wangfh5/paseo-folder-explorer#readme",
+  "keywords": [
+    "paseo",
+    "paseo-plugin",
+    "file-explorer",
+    "folders",
+    "explorer"
+  ],
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "OVERVIEW.*.md",
+    "README.md",
+    "README.*.md",
+    "LICENSE",
+    "icon.png",
+    "docs/",
+    "index.client.tsx",
+    "index.server.ts",
+    "client/",
+    "server/",
+    "shared/"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.20.2",
+    "@tanstack/react-query": "^5.90.11",
+    "@types/node": "^22.20.7",
+    "@types/react": "~19.2.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "typescript": "^5.9.3",
+    "zod": "^4.4.3"
+  }
+}

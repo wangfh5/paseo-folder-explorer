@@ -1,0 +1,20 @@
+{
+  "id": "folder-explorer",
+  "name": "Folder explorer",
+  "description": "Browse any folder on the host from a workspace's Explorer, in a tab that looks and works like the built-in Files tab.",
+  "translations": {
+    "zh-CN": {
+      "name": "文件夹浏览器",
+      "description": "在 workspace 的 Explorer 中浏览主机上的任意文件夹，外观和用法与内置的 Files 标签页一致。"
+    }
+  },
+  "icon": "icon.png",
+  "media": [
+    "docs/images/folders-tab.png",
+    "docs/images/context-menu.png",
+    "docs/images/folders-tab-dark.png"
+  ],
+  "requirements": {
+    "paseo": ">=0.20.2"
+  }
+}
